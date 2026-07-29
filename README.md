@@ -17,6 +17,8 @@ GameStop Stock	Yahoo Finance - GME
 GameStop Revenue	Macrotrends - GameStop Revenue
 
 
+
+
  Instructions to Run the Notebook
 Install Required Libraries Run the following command in your terminal or notebook environment:
 
